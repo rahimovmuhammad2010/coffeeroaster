@@ -1,0 +1,314 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    font-family: " Fraunces ", "Barlow", sans-serif;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 20px 0px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0px;
+}
+
+.headright__list {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    list-style: none;
+}
+
+.headlist__item--link {
+    text-decoration: none;
+    color: #83888F;
+    text-transform: uppercase;
+}
+
+.simple {
+    background-image: url('../images/simple.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    box-sizing: border-box;
+    width: 100%;
+    height: 600px;
+    padding: 100px;
+    color: white;
+    border-radius: 5px;
+    margin-bottom: 50px;
+}
+
+.simple__heading {
+    font-family: "Fraunces";
+    font-weight: 900;
+    font-size: 72px;
+    line-height: 72px;
+    letter-spacing: 0px;
+    width: 493px;
+    margin: 0px;
+}
+
+.simple__text {
+    font-family: "Barlow";
+    font-weight: 400;
+    font-size: 16px;
+    width: 445px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    margin: 50px 0px;
+    opacity: 80%;
+}
+
+.simple__link {
+    font-family: " Fraunces ";
+    font-weight: 900;
+    font-size: 18px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    text-align: center;
+    background-color: #66D2CF;
+    border-radius: 6px;
+    display: block;
+    width: 217px;
+    height: 56px;
+    padding-top: 15px;
+    box-sizing: border-box;
+    text-decoration: none;
+    color: white;
+}
+
+.collection {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    background-image: url("../images/collection-bg.png");
+    background-position: top;
+    background-repeat: no-repeat;
+    padding: 130px;
+    width: 1111px;
+    height: 525px;
+    margin: 0 auto;
+    margin-top: 100px;
+    text-align: center;
+
+}
+
+.collection__item__title {
+    font-family: "Fraunces";
+    font-weight: 900;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0px;
+    text-align: center;
+    color: #333D4B;
+}
+
+.collection__item__text {
+    font-family: " Barlow";
+    font-weight: 400;
+    font-size: 16px;
+    width: 255px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    text-align: center;
+    color: #333D4B;
+}
+
+.choose {
+    text-align: center;
+    background-image: url("../images/quality__bg.png");
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 577px;
+    text-align: center;
+    padding: 100px 50px;
+    box-sizing: border-box;
+    margin-bottom: 300px;
+    border-radius: 15px;
+}
+
+.choose__cards {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    align-items: center;
+    margin-top: 50px;
+
+
+}
+
+.choose__cards__list {
+    text-align: center;
+    padding: 80px 40px;
+    list-style: none;
+    background-color: #0E8784;
+    color: white;
+    border-radius: 10px;
+    width: 350px;
+}
+
+.choose__heading {
+    font-family: "Fraunces";
+    font-weight: 900;
+    font-size: 40px;
+    line-height: 48px;
+    letter-spacing: 0px;
+    text-align: center;
+    color: white;
+}
+
+.choose__text {
+    font-family: "Barlow";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    text-align: center;
+    width: 540px;
+    margin: 0 auto;
+    color: #FEFCF7;
+    opacity: 80%;
+}
+
+.choose__item__heading {
+    font-family: "Fraunces";
+    font-weight: 900;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0px;
+    text-align: center;
+
+}
+
+.choose__item__text {
+    font-family: "Barlow";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    text-align: center;
+    width: 255px;
+    margin: 0 auto;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #333D4B;
+    width: 100%;
+    height: 150px;
+
+}
+
+.work {
+    padding: 20px 100px;
+    box-sizing: border-box;
+    margin-bottom: 100px;
+}
+
+.work__title {
+    font-family: "Fraunces";
+    font-weight: 900;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0px;
+    color: #83888F;
+}
+
+.work__cards {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.work__cards__number {
+    font-family: "Fraunces";
+    font-weight: 900;
+    font-size: 72px;
+    line-height: 72px;
+    letter-spacing: 0px;
+    color: #FDD6BA;
+    margin: 0px;
+}
+
+.work__cards__heading {
+    font-family: "Fraunces";
+    font-weight: 900;
+    font-size: 32px;
+    line-height: 36px;
+    letter-spacing: 0px;
+    color: #333D4B;
+    width: 255px;
+    margin: 30px 0px;
+}
+
+.work__cards__text {
+    font-family: "Barlow";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    width: 285px;
+}
+
+.work__btn {
+
+    background-color: #66D2CF;
+    padding: 20px 40px;
+    border: none;
+    color: #FEFCF7;
+    font-family: "Fraunces";
+    font-weight: 900;
+    font-size: 18px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    text-align: center;
+    border-radius: 6px;
+}
+
+.footer__left {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 200px;
+}
+
+.footer__list {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.footer__list--item {
+
+    color: #83888F;
+    list-style: none;
+}
+
+.footer__item--link {
+    font-family: "Barlow";
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 15px;
+    letter-spacing: 0.92px;
+    text-transform: uppercase;
+    color: #83888F;
+    text-decoration: none;
+}
+
+.footer__right {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
